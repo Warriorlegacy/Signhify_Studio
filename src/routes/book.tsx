@@ -1,1 +1,341 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgewogIENhbGVuZGFyQ2xvY2ssCiAgTWVzc2FnZUNpcmNsZSwKICBQaG9uZSwKICBTcGFya2xlcywKICBTZW5kLAogIENoZWNrQ2lyY2xlMiwKICBMb2FkZXIyLAogIENhbGVuZGFyIGFzIENhbGVuZGFySWNvbiwKfSBmcm9tICJsdWNpZGUtcmVhY3QiOwppbXBvcnQgeyBCcmVhZGNydW1icyB9IGZyb20gIkAvY29tcG9uZW50cy9CcmVhZGNydW1icyI7CmltcG9ydCB7IHN1Ym1pdExlYWQgfSBmcm9tICJAL2xpYi9sZWFkcy5mdW5jdGlvbnMiOwppbXBvcnQgeyB1c2VTZXJ2ZXJGbiB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1zdGFydCI7CmltcG9ydCB7IHRvYXN0IH0gZnJvbSAic29ubmVyIjsKCmV4cG9ydCBjb25zdCBSb3V0ZSA9IGNyZWF0ZUZpbGVSb3V0ZSgiL2Jvb2siKSh7CiAgaGVhZDogKCkgPT4gKHsKICAgIG1ldGE6IFsKICAgICAgeyB0aXRsZTogIkJvb2sgYW4gQUkgRW5naW5lZXJpbmcgQ2FsbCDigJQgU2lnbmhpZnkgUHJvZHVjdCBTdHVkaW8iIH0sCiAgICAgIHsKICAgICAgICBuYW1lOiAiZGVzY3JpcHRpb24iLAogICAgICAgIGNvbnRlbnQ6CiAgICAgICAgICAiUGljayBhIDMwLW1pbnV0ZSBkaXNjb3ZlcnkgY2FsbCBzbG90IHdpdGggUGl5dXNoIFJhaiBTaW5naC4gU2NvcGUgeW91ciBTYWFTIGlkZWEsIG1hcCB0aGUgdGVjaCBzdGFjaywgYW5kIGdldCBhbiBleGVjdXRpb24gYmx1ZXByaW50LiIsCiAgICAgIH0sCiAgICAgIHsgcHJvcGVydHk6ICJvZzp0aXRsZSIsIGNvbnRlbnQ6ICJCb29rIGFuIEFJIEVuZ2luZWVyaW5nIENhbGwg4oCUIFNpZ25oaWZ5IFByb2R1Y3QgU3R1ZGlvIiB9LAogICAgICB7CiAgICAgICAgcHJvcGVydHk6ICJvZzpkZXNjcmlwdGlvbiIsCiAgICAgICAgY29udGVudDogIjMwIG1pbnV0ZXMgd2l0aCB0aGUgU2lnbmhpZnkgZm91bmRlciB0byBzY29wZSB5b3VyIEFJIHByb2R1Y3QgYnVpbGQuIiwKICAgICAgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOnVybCIsIGNvbnRlbnQ6ICJodHRwczovL3NpZ25oaWZ5LmRwZG5zLm9yZy9ib29rIiB9LAogICAgXSwKICAgIGxpbmtzOiBbeyByZWw6ICJjYW5vbmljYWwiLCBocmVmOiAiaHR0cHM6Ly9zaWduaGlmeS5kcGRucy5vcmcvYm9vayIgfV0sCiAgfSksCiAgY29tcG9uZW50OiBCb29rUGFnZSwKfSk7Cgpjb25zdCBDQUxfVVJMID0gImh0dHBzOi8vY2FsZW5kbHkuY29tL3NpZ25oaWZ5LzMwbWluIjsKY29uc3QgV0hBVFNBUFAgPQogICJodHRwczovL3dhLm1lLzkxNjIwMjQ0MjY5MD90ZXh0PUhpJTIwU2lnbmhpZnklMkMlMjBJJTI3ZCUyMGxpa2UlMjB0byUyMGRpc2N1c3MlMjBhJTIwYnVpbGQuIjsKCmNvbnN0IFRJTUVfU0xPVFMgPSBbCiAgIjEwOjAwIEFNIElTVCAoMDQ6MzAgQU0gVVRDKSIsCiAgIjAyOjAwIFBNIElTVCAoMDg6MzAgQU0gVVRDKSIsCiAgIjA1OjAwIFBNIElTVCAoMTE6MzAgQU0gVVRDKSIsCiAgIjA4OjAwIFBNIElTVCAoMDI6MzAgUE0gVVRDIC8gMTA6MzAgQU0gRVNUKSIsCiAgIjEwOjMwIFBNIElTVCAoMDU6MDAgUE0gVVRDIC8gMDE6MDAgUE0gRVNUKSIsCl07CgpmdW5jdGlvbiBCb29rUGFnZSgpIHsKICBjb25zdCBzdWJtaXRMZWFkRm4gPSB1c2VTZXJ2ZXJGbihzdWJtaXRMZWFkKTsKICBjb25zdCBbdGFiLCBzZXRUYWJdID0gdXNlU3RhdGU8ImZvcm0iIHwgImNhbGVuZGx5Ij4oImZvcm0iKTsKICBjb25zdCBbbmFtZSwgc2V0TmFtZV0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2VtYWlsLCBzZXRFbWFpbF0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2RhdGUsIHNldERhdGVdID0gdXNlU3RhdGUoIiIpOwogIGNvbnN0IFtzbG90LCBzZXRTbG90XSA9IHVzZVN0YXRlKFRJTUVfU0xPVFNbM10pOwogIGNvbnN0IFtwcm9qZWN0VHlwZSwgc2V0UHJvamVjdFR5cGVdID0gdXNlU3RhdGUoIkFJIFNhYVMgTVZQIik7CiAgY29uc3QgW25vdGVzLCBzZXROb3Rlc10gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW3N1Ym1pdHRpbmcsIHNldFN1Ym1pdHRpbmddID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFtzdWJtaXR0ZWQsIHNldFN1Ym1pdHRlZF0gPSB1c2VTdGF0ZShmYWxzZSk7CgogIGNvbnN0IGhhbmRsZUZvcm1TdWJtaXQgPSBhc3luYyAoZTogUmVhY3QuRm9ybUV2ZW50KSA9PiB7CiAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICBpZiAoIWVtYWlsIHx8ICFlbWFpbC5pbmNsdWRlcygiQCIpKSB7CiAgICAgIHRvYXN0LmVycm9yKCJQbGVhc2UgZW50ZXIgYSB2YWxpZCB3b3JrIGVtYWlsIGFkZHJlc3MuIik7CiAgICAgIHJldHVybjsKICAgIH0KCiAgICBzZXRTdWJtaXR0aW5nKHRydWUpOwogICAgdHJ5IHsKICAgICAgYXdhaXQgc3VibWl0TGVhZEZuKHsKICAgICAgICBkYXRhOiB7CiAgICAgICAgICBuYW1lOiBuYW1lLnRyaW0oKSB8fCBlbWFpbC5zcGxpdCgiQCIpWzBdLAogICAgICAgICAgZW1haWw6IGVtYWlsLnRyaW0oKSwKICAgICAgICAgIGNvbXBhbnk6ICIiLAogICAgICAgICAgdHlwZTogcHJvamVjdFR5cGUsCiAgICAgICAgICBzY29wZTogYERpc2NvdmVyeSBDYWxsIEJvb2tpbmcgb24gJHtkYXRlIHx8ICJOZXh0IEF2YWlsYWJsZSBTbG90In0gYXQgJHtzbG90fWAsCiAgICAgICAgICBidWRnZXQ6ICLigrkyNSwwMDAgLyAkMjk5IOKAlCBTdGFydGVyIEJ1aWxkIChmaXhlZCwgb25lLXRpbWUpIiwKICAgICAgICAgIHRpbWVsaW5lOiAiMSB3ZWVrIiwKICAgICAgICAgIGdvYWxzOiBbcHJvamVjdFR5cGVdLAogICAgICAgICAgbWVzc2FnZTogbm90ZXMudHJpbSgpIHx8IGBCb29rZWQgZGlzY292ZXJ5IGNhbGwgc2xvdDogJHtkYXRlIHx8ICJTb29uZXN0In0gJHtzbG90fWAsCiAgICAgICAgfSwKICAgICAgfSk7CiAgICAgIHNldFN1Ym1pdHRlZCh0cnVlKTsKICAgICAgdG9hc3Quc3VjY2VzcygiRGlzY292ZXJ5IGNhbGwgcmVxdWVzdGVkISBQaXl1c2ggd2lsbCBjb25maXJtIHlvdXIgY2FsZW5kYXIgaW52aXRlIHNob3J0bHkuIik7CiAgICB9IGNhdGNoIChlcnI6IGFueSkgewogICAgICBjb25zb2xlLmVycm9yKCJCb29raW5nIGVycm9yOiIsIGVycik7CiAgICAgIHRvYXN0LmVycm9yKGVyci5tZXNzYWdlIHx8ICJGYWlsZWQgdG8gYm9vayBzbG90LiBQbGVhc2UgbWVzc2FnZSBQaXl1c2ggb24gV2hhdHNBcHAuIik7CiAgICB9IGZpbmFsbHkgewogICAgICBzZXRTdWJtaXR0aW5nKGZhbHNlKTsKICAgIH0KICB9OwoKICByZXR1cm4gKAogICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJyZWxhdGl2ZSBwdC0zMiBwYi0yNCBtaW4taC1zY3JlZW4iPgogICAgICA8ZGl2IGNsYXNzTmFtZT0ibXgtYXV0byBtYXgtdy02eGwgcHgtNiI+CiAgICAgICAgPEJyZWFkY3J1bWJzIGl0ZW1zPXtbeyBsYWJlbDogIkJvb2sgQ2FsbCIsIHRvOiAiL2Jvb2siIH1dfSAvPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0ZXh0LXhzIHVwcGVyY2FzZSB0cmFja2luZy1bMC4yNWVtXSB0ZXh0LXByaW1hcnkgbWItMyI+Qm9vayB0aGUgc3R1ZGlvPC9kaXY+CiAgICAgICAgPGgxIGNsYXNzTmFtZT0iZm9udC1kaXNwbGF5IHRleHQtNXhsIHNtOnRleHQtNnhsIGZvbnQtYmxhY2sgbWF4LXctM3hsIj4KICAgICAgICAgIDMwIG1pbnV0ZXMuIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1ncmFkaWVudCI+QSByZWFsIHBsYW4uPC9zcGFuPgogICAgICAgIDwvaDE+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC01IG1heC13LTJ4bCB0ZXh0LW11dGVkLWZvcmVncm91bmQgdGV4dC1sZyI+CiAgICAgICAgICBSZXF1ZXN0IGEgZGlzY292ZXJ5IHNsb3Qgb3IgcGljayBhIENhbGVuZGx5IHRpbWUgYmVsb3cuIFdlJnJzcXVvO2xsIHNjb3BlIHRoZSBpZGVhLCBtYXAgYQogICAgICAgICAgYnVpbGQsIGFuZCBkZWNpZGUgaWYgU2lnbmhpZnkgaXMgdGhlIHJpZ2h0IHRlYW0gdG8gc2hpcCBpdC4gTm8gZGVjay4gTm8gc2NyaXB0LgogICAgICAgIDwvcD4KCiAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTggZmxleCBnYXAtMyBib3JkZXItYiBib3JkZXItYm9yZGVyLzYwIHBiLTQiPgogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBzZXRUYWIoImZvcm0iKX0KICAgICAgICAgICAgY2xhc3NOYW1lPXtgaW5saW5lLWZsZXggaXRlbXMtY2VudGVyIGdhcC0yIHJvdW5kZWQteGwgcHgtNSBweS0yLjUgdGV4dC14cyBmb250LWJvbGQgdHJhbnNpdGlvbiAkewogICAgICAgICAgICAgIHRhYiA9PT0gImZvcm0iCiAgICAgICAgICAgICAgICA/ICJiZy1wcmltYXJ5IHRleHQtcHJpbWFyeS1mb3JlZ3JvdW5kIHNoYWRvdy1bMF8wXzIwcHhfLTRweF92YXIoLS1wcmltYXJ5LWdsb3cpXSIKICAgICAgICAgICAgICAgIDogImJvcmRlciBib3JkZXItYm9yZGVyLzYwIGJnLXN1cmZhY2UvNTAgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIGhvdmVyOnRleHQtZm9yZWdyb3VuZCIKICAgICAgICAgICAgfWB9CiAgICAgICAgICA+CiAgICAgICAgICAgIDxTcGFya2xlcyBzaXplPXsxNH0gLz4gSW5zdGFudCBCb29raW5nIEZvcm0gKERpcmVjdCkKICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBzZXRUYWIoImNhbGVuZGx5Iil9CiAgICAgICAgICAgIGNsYXNzTmFtZT17YGlubGluZS1mbGV4IGl0ZW1zLWNlbnRlciBnYXAtMiByb3VuZGVkLXhsIHB4LTUgcHktMi41IHRleHQteHMgZm9udC1ib2xkIHRyYW5zaXRpb24gJHsKICAgICAgICAgICAgICB0YWIgPT09ICJjYWxlbmRseSIKICAgICAgICAgICAgICAgID8gImJnLXByaW1hcnkgdGV4dC1wcmltYXJ5LWZvcmVncm91bmQgc2hhZG93LVswXzBfMjBweF8tNHB4X3ZhcigtLXByaW1hcnktZ2xvdyldIgogICAgICAgICAgICAgICAgOiAiYm9yZGVyIGJvcmRlci1ib3JkZXIvNjAgYmctc3VyZmFjZS81MCB0ZXh0LW11dGVkLWZvcmVncm91bmQgaG92ZXI6dGV4dC1mb3JlZ3JvdW5kIgogICAgICAgICAgICB9YH0KICAgICAgICAgID4KICAgICAgICAgICAgPENhbGVuZGFySWNvbiBzaXplPXsxNH0gLz4gQ2FsZW5kbHkgRW1iZWQKICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgIDwvZGl2PgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtOCBncmlkIGxnOmdyaWQtY29scy1bMWZyXzMyMHB4XSBnYXAtNiI+CiAgICAgICAgICB7dGFiID09PSAiZm9ybSIgPyAoCiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyb3VuZGVkLTJ4bCBib3JkZXIgYm9yZGVyLWJvcmRlciBiZy1jYXJkIHAtNiBzbTpwLTggc2hhZG93LVt2YXIoLS1zaGFkb3ctY2FyZCldIj4KICAgICAgICAgICAgICB7c3VibWl0dGVkID8gKAogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRleHQtY2VudGVyIHB5LTEyIHNwYWNlLXktNCI+CiAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJpbmxpbmUtZmxleCBoLTE2IHctMTYgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtZnVsbCBiZy1wcmltYXJ5LzIwIHRleHQtcHJpbWFyeSI+CiAgICAgICAgICAgICAgICAgICAgPENoZWNrQ2lyY2xlMiBzaXplPXszMn0gLz4KICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9InRleHQtMnhsIGZvbnQtYm9sZCBmb250LWRpc3BsYXkiPkNhbGwgU2xvdCBSZXF1ZXN0ZWQhPC9oMz4KICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBtYXgtdy1tZCBteC1hdXRvIj4KICAgICAgICAgICAgICAgICAgICBXZSByZWNlaXZlZCB5b3VyIHJlcXVlc3QgZm9yeyIgIn0KICAgICAgICAgICAgICAgICAgICA8c3Ryb25nIGNsYXNzTmFtZT0idGV4dC1mb3JlZ3JvdW5kIj57ZGF0ZSB8fCAiTmV4dCBBdmFpbGFibGUgU2xvdCJ9PC9zdHJvbmc+IGF0eyIgIn0KICAgICAgICAgICAgICAgICAgICA8c3Ryb25nIGNsYXNzTmFtZT0idGV4dC1wcmltYXJ5Ij57c2xvdH08L3N0cm9uZz4uIFBpeXVzaCBSYWogU2luZ2ggd2lsbCBjb25maXJtCiAgICAgICAgICAgICAgICAgICAgdmlhIEdvb2dsZSBDYWxlbmRhciBpbnZpdGUuCiAgICAgICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InB0LTQgZmxleCBmbGV4LXdyYXAganVzdGlmeS1jZW50ZXIgZ2FwLTMiPgogICAgICAgICAgICAgICAgICAgIDxhCiAgICAgICAgICAgICAgICAgICAgICBocmVmPXtXSEFUU0FQUH0KICAgICAgICAgICAgICAgICAgICAgIHRhcmdldD0iX2JsYW5rIgogICAgICAgICAgICAgICAgICAgICAgcmVsPSJub3JlZmVycmVyIgogICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJpbmxpbmUtZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTIgcm91bmRlZC14bCBiZy1lbWVyYWxkLTYwMCBweC01IHB5LTIuNSB0ZXh0LXhzIGZvbnQtc2VtaWJvbGQgdGV4dC13aGl0ZSBob3ZlcjpiZy1lbWVyYWxkLTUwMCB0cmFuc2l0aW9uIgogICAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICAgIPCfkqwgQ29uZmlybSBTbG90IG9uIFdoYXRzQXBwCiAgICAgICAgICAgICAgICAgICAgPC9hPgogICAgICAgICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldFN1Ym1pdHRlZChmYWxzZSl9CiAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9InJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci13aGl0ZS8xMCBweC01IHB5LTIuNSB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBob3Zlcjp0ZXh0LWZvcmVncm91bmQgdHJhbnNpdGlvbiIKICAgICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAgICBCb29rIEFub3RoZXIgU2xvdAogICAgICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICkgOiAoCiAgICAgICAgICAgICAgICA8Zm9ybSBvblN1Ym1pdD17aGFuZGxlRm9ybVN1Ym1pdH0gY2xhc3NOYW1lPSJzcGFjZS15LTYiPgogICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYm9yZGVyLWIgYm9yZGVyLWJvcmRlci81MCBwYi00Ij4KICAgICAgICAgICAgICAgICAgICA8aDIgY2xhc3NOYW1lPSJmb250LWRpc3BsYXkgdGV4dC14bCBmb250LWJvbGQgZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTIiPgogICAgICAgICAgICAgICAgICAgICAgPFNwYXJrbGVzIGNsYXNzTmFtZT0idGV4dC1wcmltYXJ5IGgtNSB3LTUiIC8+IFJlcXVlc3QgYSAzMC1NaW4gRGlzY292ZXJ5IENhbGwKICAgICAgICAgICAgICAgICAgICA8L2gyPgogICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQgbXQtMSI+CiAgICAgICAgICAgICAgICAgICAgICBEaXJlY3QgYm9va2luZyBjb25maXJtZWQgd2l0aGluIDIgaG91cnMuCiAgICAgICAgICAgICAgICAgICAgPC9wPgogICAgICAgICAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIHNtOmdyaWQtY29scy0yIGdhcC00Ij4KICAgICAgICAgICAgICAgICAgICA8ZGl2PgogICAgICAgICAgICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT0idGV4dC14cyBmb250LXNlbWlib2xkIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBibG9jayBtYi0xIj4KICAgICAgICAgICAgICAgICAgICAgICAgWW91ciBGdWxsIE5hbWUgKgogICAgICAgICAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICAgICAgICAgICAgICB0eXBlPSJ0ZXh0IgogICAgICAgICAgICAgICAgICAgICAgICByZXF1aXJlZAogICAgICAgICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj0iQWxleCBNZXJjZXIiCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlPXtuYW1lfQogICAgICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZT17KGUpID0+IHNldE5hbWUoZS50YXJnZXQudmFsdWUpfQogICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9InctZnVsbCByb3VuZGVkLXhsIGJvcmRlciBib3JkZXItYm9yZGVyLzgwIGJnLXN1cmZhY2UvNjAgcHgtMy41IHB5LTIuNSB0ZXh0LXhzIHRleHQtZm9yZWdyb3VuZCBmb2N1czpib3JkZXItcHJpbWFyeSBmb2N1czpvdXRsaW5lLW5vbmUiCiAgICAgICAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJ0ZXh0LXhzIGZvbnQtc2VtaWJvbGQgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIGJsb2NrIG1iLTEiPgogICAgICAgICAgICAgICAgICAgICAgICBXb3JrIEVtYWlsICoKICAgICAgICAgICAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgICAgICAgICAgdHlwZT0iZW1haWwiCiAgICAgICAgICAgICAgICAgICAgICAgIHJlcXVpcmVkCiAgICAgICAgICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyPSJhbGV4QGNvbXBhbnkuY29tIgogICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZT17ZW1haWx9CiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0RW1haWwoZS50YXJnZXQudmFsdWUpfQogICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9InctZnVsbCByb3VuZGVkLXhsIGJvcmRlciBib3JkZXItYm9yZGVyLzgwIGJnLXN1cmZhY2UvNjAgcHgtMy41IHB5LTIuNSB0ZXh0LXhzIHRleHQtZm9yZWdyb3VuZCBmb2N1czpib3JkZXItcHJpbWFyeSBmb2N1czpvdXRsaW5lLW5vbmUiCiAgICAgICAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIHNtOmdyaWQtY29scy0yIGdhcC00Ij4KICAgICAgICAgICAgICAgICAgICA8ZGl2PgogICAgICAgICAgICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT0idGV4dC14cyBmb250LXNlbWlib2xkIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBibG9jayBtYi0xIj4KICAgICAgICAgICAgICAgICAgICAgICAgUHJlZmVycmVkIERhdGUKICAgICAgICAgICAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgICAgICAgICAgdHlwZT0iZGF0ZSIKICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWU9e2RhdGV9CiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0RGF0ZShlLnRhcmdldC52YWx1ZSl9CiAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0idy1mdWxsIHJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1ib3JkZXIvODAgYmctc3VyZmFjZS82MCBweC0zLjUgcHktMi41IHRleHQteHMgdGV4dC1mb3JlZ3JvdW5kIGZvY3VzOmJvcmRlci1wcmltYXJ5IGZvY3VzOm91dGxpbmUtbm9uZSIKICAgICAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgPGRpdj4KICAgICAgICAgICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9InRleHQteHMgZm9udC1zZW1pYm9sZCB0ZXh0LW11dGVkLWZvcmVncm91bmQgYmxvY2sgbWItMSI+CiAgICAgICAgICAgICAgICAgICAgICAgIFByb2plY3QgQ2F0ZWdvcnkKICAgICAgICAgICAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgICAgICAgICAgICA8c2VsZWN0CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlPXtwcm9qZWN0VHlwZX0KICAgICAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2U9eyhlKSA9PiBzZXRQcm9qZWN0VHlwZShlLnRhcmdldC52YWx1ZSl9CiAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0idy1mdWxsIHJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1ib3JkZXIvODAgYmctc3VyZmFjZS82MCBweC0zLjUgcHktMi41IHRleHQteHMgdGV4dC1mb3JlZ3JvdW5kIGZvY3VzOmJvcmRlci1wcmltYXJ5IGZvY3VzOm91dGxpbmUtbm9uZSIKICAgICAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0iQUkgU2FhUyBNVlAiPkFJIFNhYVMgTVZQICgyLVdlZWsgU3ByaW50KTwvb3B0aW9uPgogICAgICAgICAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJTdGFydGVyIEJ1aWxkIj5TdGFydGVyIEJ1aWxkIOKAlCDigrkyNSwwMDAgLyAkMjk5IChmaXhlZCwgMSB3ZWVrKTwvb3B0aW9uPgogICAgICAgICAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJGdWxsIFN0YWNrIEFwcCI+RnVsbCBTdGFjayBDdXN0b20gV2ViIEFwcDwvb3B0aW9uPgogICAgICAgICAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJEaWdpdGFsIE1hcmtldGluZyI+QUkgRGlnaXRhbCBNYXJrZXRpbmcgJiBHcm93dGg8L29wdGlvbj4KICAgICAgICAgICAgICAgICAgICAgIDwvc2VsZWN0PgogICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT0idGV4dC14cyBmb250LXNlbWlib2xkIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBibG9jayBtYi0yIj4KICAgICAgICAgICAgICAgICAgICAgIFByZWZlcnJlZCBUaW1lIFNsb3QKICAgICAgICAgICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIGdyaWQtY29scy0xIHNtOmdyaWQtY29scy0yIGdhcC0yIj4KICAgICAgICAgICAgICAgICAgICAgIHtUSU1FX1NMT1RTLm1hcCgocykgPT4gKAogICAgICAgICAgICAgICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgICAgICAgICAgICAga2V5PXtzfQogICAgICAgICAgICAgICAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBzZXRTbG90KHMpfQogICAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17YHAtMi41IHJvdW5kZWQteGwgYm9yZGVyIHRleHQtbGVmdCB0ZXh0LXhzIHRyYW5zaXRpb24gJHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNsb3QgPT09IHMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPyAiYm9yZGVyLXByaW1hcnkgYmctcHJpbWFyeS8xMCB0ZXh0LWZvcmVncm91bmQgZm9udC1zZW1pYm9sZCIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgOiAiYm9yZGVyLWJvcmRlci82MCBiZy1zdXJmYWNlLzQwIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBob3Zlcjpib3JkZXItYm9yZGVyIgogICAgICAgICAgICAgICAgICAgICAgICAgIH1gfQogICAgICAgICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAgICAgICAge3N9CiAgICAgICAgICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgICAgICAgICAgKSl9CiAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgICAgICAgPGRpdj4KICAgICAgICAgICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJ0ZXh0LXhzIGZvbnQtc2VtaWJvbGQgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIGJsb2NrIG1iLTEiPgogICAgICAgICAgICAgICAgICAgICAgV2hhdCBhcmUgeW91IGxvb2tpbmcgdG8gYnVpbGQ/IChPcHRpb25hbCkKICAgICAgICAgICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICAgICAgICAgIDx0ZXh0YXJlYQogICAgICAgICAgICAgICAgICAgICAgcm93cz17M30KICAgICAgICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyPSJCcmllZmx5IGRlc2NyaWJlIHlvdXIgcHJvZHVjdCBpZGVhLCB0YXJnZXQgYXVkaWVuY2UsIG9yIHN0YWNrIHF1ZXN0aW9ucy4uLiIKICAgICAgICAgICAgICAgICAgICAgIHZhbHVlPXtub3Rlc30KICAgICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0Tm90ZXMoZS50YXJnZXQudmFsdWUpfQogICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJ3LWZ1bGwgcm91bmRlZC14bCBib3JkZXIgYm9yZGVyLWJvcmRlci84MCBiZy1zdXJmYWNlLzYwIHB4LTMuNSBweS0yLjUgdGV4dC14cyB0ZXh0LWZvcmVncm91bmQgZm9jdXM6Ym9yZGVyLXByaW1hcnkgZm9jdXM6b3V0bGluZS1ub25lIgogICAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgICAgICAgIHR5cGU9InN1Ym1pdCIKICAgICAgICAgICAgICAgICAgICBkaXNhYmxlZD17c3VibWl0dGluZ30KICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9InctZnVsbCBweS0zLjUgcm91bmRlZC14bCBiZy1wcmltYXJ5IHRleHQtcHJpbWFyeS1mb3JlZ3JvdW5kIGZvbnQtYm9sZCB0ZXh0LXNtIHNoYWRvdy1bMF8wXzMwcHhfLTZweF92YXIoLS1wcmltYXJ5LWdsb3cpXSBob3ZlcjpicmlnaHRuZXNzLTExMCB0cmFuc2l0aW9uIGZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGdhcC0yIgogICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAge3N1Ym1pdHRpbmcgPyAoCiAgICAgICAgICAgICAgICAgICAgICA8PgogICAgICAgICAgICAgICAgICAgICAgICA8TG9hZGVyMiBjbGFzc05hbWU9ImFuaW1hdGUtc3BpbiBoLTQgdy00IiAvPiBSZXNlcnZpbmcgU2xvdC4uLgogICAgICAgICAgICAgICAgICAgICAgPC8+CiAgICAgICAgICAgICAgICAgICAgKSA6ICgKICAgICAgICAgICAgICAgICAgICAgIDw+CiAgICAgICAgICAgICAgICAgICAgICAgIDxTZW5kIHNpemU9ezE2fSAvPiBSZXF1ZXN0IERpc2NvdmVyeSBDYWxsIFNsb3QKICAgICAgICAgICAgICAgICAgICAgIDwvPgogICAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgICAgPC9mb3JtPgogICAgICAgICAgICAgICl9CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgKSA6ICgKICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InJvdW5kZWQtMnhsIGJvcmRlciBib3JkZXItYm9yZGVyIGJnLWNhcmQgb3ZlcmZsb3ctaGlkZGVuIHNoYWRvdy1bdmFyKC0tc2hhZG93LWNhcmQpXSI+CiAgICAgICAgICAgICAgPGlmcmFtZQogICAgICAgICAgICAgICAgdGl0bGU9IkJvb2sgYSBjYWxsIHdpdGggU2lnbmhpZnkiCiAgICAgICAgICAgICAgICBzcmM9e0NBTF9VUkx9CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9InctZnVsbCBoLVs3MjBweF0gYm9yZGVyLTAgYmctYmFja2dyb3VuZCIKICAgICAgICAgICAgICAgIGxvYWRpbmc9ImxhenkiCiAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICApfQoKICAgICAgICAgIDxhc2lkZSBjbGFzc05hbWU9InNwYWNlLXktNCI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyb3VuZGVkLTJ4bCBib3JkZXIgYm9yZGVyLXByaW1hcnkvMzAgYmctcHJpbWFyeS81IHAtNiI+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImlubGluZS1mbGV4IGgtOSB3LTkgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtbGcgYmctcHJpbWFyeS8xNSB0ZXh0LXByaW1hcnkgbWItMyI+CiAgICAgICAgICAgICAgICA8Q2FsZW5kYXJDbG9jayBzaXplPXsxNn0gLz4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZm9udC1kaXNwbGF5IGZvbnQtc2VtaWJvbGQiPldoYXQgd2UgY292ZXI8L2Rpdj4KICAgICAgICAgICAgICA8dWwgY2xhc3NOYW1lPSJtdC0yIHRleHQtc20gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIHNwYWNlLXktMS41Ij4KICAgICAgICAgICAgICAgIDxsaT7CtyBZb3VyIGlkZWEsIGluIHlvdXIgd29yZHM8L2xpPgogICAgICAgICAgICAgICAgPGxpPsK3IFNjb3BlLCBzdGFjayBhbmQgdGltZWxpbmU8L2xpPgogICAgICAgICAgICAgICAgPGxpPsK3IEhvbmVzdCBwcmljaW5nIHJhbmdlPC9saT4KICAgICAgICAgICAgICAgIDxsaT7CtyBXaGV0aGVyIEFJIGFnZW50cyBmaXQgdGhlIGJ1aWxkPC9saT4KICAgICAgICAgICAgICA8L3VsPgogICAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICAgIDxhCiAgICAgICAgICAgICAgaHJlZj17V0hBVFNBUFB9CiAgICAgICAgICAgICAgdGFyZ2V0PSJfYmxhbmsiCiAgICAgICAgICAgICAgcmVsPSJub3JlZmVycmVyIgogICAgICAgICAgICAgIGNsYXNzTmFtZT0iYmxvY2sgcm91bmRlZC0yeGwgYm9yZGVyIGJvcmRlci1ib3JkZXIgYmctY2FyZCBwLTYgaG92ZXI6Ym9yZGVyLXByaW1hcnkvNjAgdHJhbnNpdGlvbiIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJpbmxpbmUtZmxleCBoLTkgdy05IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLWxnIGJnLWVtZXJhbGQtNTAwLzE1IHRleHQtZW1lcmFsZC00MDAgbWItMyI+CiAgICAgICAgICAgICAgICA8TWVzc2FnZUNpcmNsZSBzaXplPXsxNn0gLz4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZm9udC1kaXNwbGF5IGZvbnQtc2VtaWJvbGQiPlByZWZlciBXaGF0c0FwcD88L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtMSB0ZXh0LXNtIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICAgICAgICBQaW5nIDxzcGFuIGNsYXNzTmFtZT0iZm9udC1tb25vIHRleHQtZm9yZWdyb3VuZCI+KzkxIDYyMDI0IDQyNjkwPC9zcGFuPiBhbmQKICAgICAgICAgICAgICAgIHdlJnJzcXVvO2xsIHBpY2sgaXQgdXAuCiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvYT4KCiAgICAgICAgICAgIDxhCiAgICAgICAgICAgICAgaHJlZj0idGVsOis5MTYyMDI0NDI2OTAiCiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJibG9jayByb3VuZGVkLTJ4bCBib3JkZXIgYm9yZGVyLWJvcmRlciBiZy1jYXJkIHAtNiBob3Zlcjpib3JkZXItcHJpbWFyeS82MCB0cmFuc2l0aW9uIgogICAgICAgICAgICA+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImlubGluZS1mbGV4IGgtOSB3LTkgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtbGcgYmctcHJpbWFyeS8xNSB0ZXh0LXByaW1hcnkgbWItMyI+CiAgICAgICAgICAgICAgICA8UGhvbmUgc2l6ZT17MTZ9IC8+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZvbnQtZGlzcGxheSBmb250LXNlbWlib2xkIj5DYWxsIGRpcmVjdGx5PC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTEgdGV4dC1zbSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPis5MSA2MjAyNCA0MjY5MDwvZGl2PgogICAgICAgICAgICA8L2E+CiAgICAgICAgICA8L2FzaWRlPgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvc2VjdGlvbj4KICApOwp9Cg==
+import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
+import {
+  CalendarClock,
+  MessageCircle,
+  Phone,
+  Sparkles,
+  Send,
+  CheckCircle2,
+  Loader2,
+  Calendar as CalendarIcon,
+} from "lucide-react";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { submitLead } from "@/lib/leads.functions";
+import { useServerFn } from "@tanstack/react-start";
+import { toast } from "sonner";
+
+export const Route = createFileRoute("/book")({
+  head: () => ({
+    meta: [
+      { title: "Book an AI Engineering Call — Signhify Product Studio" },
+      {
+        name: "description",
+        content:
+          "Pick a 30-minute discovery call slot with Piyush Raj Singh. Scope your SaaS idea, map the tech stack, and get an execution blueprint.",
+      },
+      { property: "og:title", content: "Book an AI Engineering Call — Signhify Product Studio" },
+      {
+        property: "og:description",
+        content: "30 minutes with the Signhify founder to scope your AI product build.",
+      },
+      { property: "og:url", content: "https://signhify.dpdns.org/book" },
+    ],
+    links: [{ rel: "canonical", href: "https://signhify.dpdns.org/book" }],
+  }),
+  component: BookPage,
+});
+
+const CAL_URL = "https://calendly.com/signhify/30min";
+const WHATSAPP =
+  "https://wa.me/916202442690?text=Hi%20Signhify%2C%20I%27d%20like%20to%20discuss%20a%20build.";
+
+const TIME_SLOTS = [
+  "10:00 AM IST (04:30 AM UTC)",
+  "02:00 PM IST (08:30 AM UTC)",
+  "05:00 PM IST (11:30 AM UTC)",
+  "08:00 PM IST (02:30 PM UTC / 10:30 AM EST)",
+  "10:30 PM IST (05:00 PM UTC / 01:00 PM EST)",
+];
+
+function BookPage() {
+  const submitLeadFn = useServerFn(submitLead);
+  const [tab, setTab] = useState<"form" | "calendly">("form");
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [date, setDate] = useState("");
+  const [slot, setSlot] = useState(TIME_SLOTS[3]);
+  const [projectType, setProjectType] = useState("AI SaaS MVP");
+  const [notes, setNotes] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleFormSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!email || !email.includes("@")) {
+      toast.error("Please enter a valid work email address.");
+      return;
+    }
+
+    setSubmitting(true);
+    try {
+      await submitLeadFn({
+        data: {
+          name: name.trim() || email.split("@")[0],
+          email: email.trim(),
+          company: "",
+          type: projectType,
+          scope: `Discovery Call Booking on ${date || "Next Available Slot"} at ${slot}`,
+          budget: "₹25,000 / $299 — Starter Build (fixed, one-time)",
+          timeline: "1 week",
+          goals: [projectType],
+          message: notes.trim() || `Booked discovery call slot: ${date || "Soonest"} ${slot}`,
+        },
+      });
+      setSubmitted(true);
+      toast.success("Discovery call requested! Piyush will confirm your calendar invite shortly.");
+    } catch (err: any) {
+      console.error("Booking error:", err);
+      toast.error(err.message || "Failed to book slot. Please message Piyush on WhatsApp.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  return (
+    <section className="relative pt-32 pb-24 min-h-screen">
+      <div className="mx-auto max-w-6xl px-6">
+        <Breadcrumbs items={[{ label: "Book Call", to: "/book" }]} />
+        <div className="text-xs uppercase tracking-[0.25em] text-primary mb-3">Book the studio</div>
+        <h1 className="font-display text-5xl sm:text-6xl font-black max-w-3xl">
+          30 minutes. <span className="text-gradient">A real plan.</span>
+        </h1>
+        <p className="mt-5 max-w-2xl text-muted-foreground text-lg">
+          Request a discovery slot or pick a Calendly time below. We&rsquo;ll scope the idea, map a
+          build, and decide if Signhify is the right team to ship it. No deck. No script.
+        </p>
+
+        <div className="mt-8 flex gap-3 border-b border-border/60 pb-4">
+          <button
+            onClick={() => setTab("form")}
+            className={`inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-xs font-bold transition ${
+              tab === "form"
+                ? "bg-primary text-primary-foreground shadow-[0_0_20px_-4px_var(--primary-glow)]"
+                : "border border-border/60 bg-surface/50 text-muted-foreground hover:text-foreground"
+            }`}
+          >
+            <Sparkles size={14} /> Instant Booking Form (Direct)
+          </button>
+          <button
+            onClick={() => setTab("calendly")}
+            className={`inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-xs font-bold transition ${
+              tab === "calendly"
+                ? "bg-primary text-primary-foreground shadow-[0_0_20px_-4px_var(--primary-glow)]"
+                : "border border-border/60 bg-surface/50 text-muted-foreground hover:text-foreground"
+            }`}
+          >
+            <CalendarIcon size={14} /> Calendly Embed
+          </button>
+        </div>
+
+        <div className="mt-8 grid lg:grid-cols-[1fr_320px] gap-6">
+          {tab === "form" ? (
+            <div className="rounded-2xl border border-border bg-card p-6 sm:p-8 shadow-[var(--shadow-card)]">
+              {submitted ? (
+                <div className="text-center py-12 space-y-4">
+                  <div className="inline-flex h-16 w-16 items-center justify-center rounded-full bg-primary/20 text-primary">
+                    <CheckCircle2 size={32} />
+                  </div>
+                  <h3 className="text-2xl font-bold font-display">Call Slot Requested!</h3>
+                  <p className="text-sm text-muted-foreground max-w-md mx-auto">
+                    We received your request for{" "}
+                    <strong className="text-foreground">{date || "Next Available Slot"}</strong> at{" "}
+                    <strong className="text-primary">{slot}</strong>. Piyush Raj Singh will confirm
+                    via Google Calendar invite.
+                  </p>
+                  <div className="pt-4 flex flex-wrap justify-center gap-3">
+                    <a
+                      href={WHATSAPP}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-xs font-semibold text-white hover:bg-emerald-500 transition"
+                    >
+                      💬 Confirm Slot on WhatsApp
+                    </a>
+                    <button
+                      onClick={() => setSubmitted(false)}
+                      className="rounded-xl border border-white/10 px-5 py-2.5 text-xs text-muted-foreground hover:text-foreground transition"
+                    >
+                      Book Another Slot
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                <form onSubmit={handleFormSubmit} className="space-y-6">
+                  <div className="border-b border-border/50 pb-4">
+                    <h2 className="font-display text-xl font-bold flex items-center gap-2">
+                      <Sparkles className="text-primary h-5 w-5" /> Request a 30-Min Discovery Call
+                    </h2>
+                    <p className="text-xs text-muted-foreground mt-1">
+                      Direct booking confirmed within 2 hours.
+                    </p>
+                  </div>
+
+                  <div className="grid sm:grid-cols-2 gap-4">
+                    <div>
+                      <label className="text-xs font-semibold text-muted-foreground block mb-1">
+                        Your Full Name *
+                      </label>
+                      <input
+                        type="text"
+                        required
+                        placeholder="Alex Mercer"
+                        value={name}
+                        onChange={(e) => setName(e.target.value)}
+                        className="w-full rounded-xl border border-border/80 bg-surface/60 px-3.5 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-xs font-semibold text-muted-foreground block mb-1">
+                        Work Email *
+                      </label>
+                      <input
+                        type="email"
+                        required
+                        placeholder="alex@company.com"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        className="w-full rounded-xl border border-border/80 bg-surface/60 px-3.5 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid sm:grid-cols-2 gap-4">
+                    <div>
+                      <label className="text-xs font-semibold text-muted-foreground block mb-1">
+                        Preferred Date
+                      </label>
+                      <input
+                        type="date"
+                        value={date}
+                        onChange={(e) => setDate(e.target.value)}
+                        className="w-full rounded-xl border border-border/80 bg-surface/60 px-3.5 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-xs font-semibold text-muted-foreground block mb-1">
+                        Project Category
+                      </label>
+                      <select
+                        value={projectType}
+                        onChange={(e) => setProjectType(e.target.value)}
+                        className="w-full rounded-xl border border-border/80 bg-surface/60 px-3.5 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none"
+                      >
+                        <option value="AI SaaS MVP">AI SaaS MVP (2-Week Sprint)</option>
+                        <option value="Starter Build">Starter Build — ₹25,000 / $299 (fixed, 1 week)</option>
+                        <option value="Full Stack App">Full Stack Custom Web App</option>
+                        <option value="Digital Marketing">AI Digital Marketing & Growth</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="text-xs font-semibold text-muted-foreground block mb-2">
+                      Preferred Time Slot
+                    </label>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                      {TIME_SLOTS.map((s) => (
+                        <button
+                          key={s}
+                          type="button"
+                          onClick={() => setSlot(s)}
+                          className={`p-2.5 rounded-xl border text-left text-xs transition ${
+                            slot === s
+                              ? "border-primary bg-primary/10 text-foreground font-semibold"
+                              : "border-border/60 bg-surface/40 text-muted-foreground hover:border-border"
+                          }`}
+                        >
+                          {s}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="text-xs font-semibold text-muted-foreground block mb-1">
+                      What are you looking to build? (Optional)
+                    </label>
+                    <textarea
+                      rows={3}
+                      placeholder="Briefly describe your product idea, target audience, or stack questions..."
+                      value={notes}
+                      onChange={(e) => setNotes(e.target.value)}
+                      className="w-full rounded-xl border border-border/80 bg-surface/60 px-3.5 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none"
+                    />
+                  </div>
+
+                  <button
+                    type="submit"
+                    disabled={submitting}
+                    className="w-full py-3.5 rounded-xl bg-primary text-primary-foreground font-bold text-sm shadow-[0_0_30px_-6px_var(--primary-glow)] hover:brightness-110 transition flex items-center justify-center gap-2"
+                  >
+                    {submitting ? (
+                      <>
+                        <Loader2 className="animate-spin h-4 w-4" /> Reserving Slot...
+                      </>
+                    ) : (
+                      <>
+                        <Send size={16} /> Request Discovery Call Slot
+                      </>
+                    )}
+                  </button>
+                </form>
+              )}
+            </div>
+          ) : (
+            <div className="rounded-2xl border border-border bg-card overflow-hidden shadow-[var(--shadow-card)]">
+              <iframe
+                title="Book a call with Signhify"
+                src={CAL_URL}
+                className="w-full h-[720px] border-0 bg-background"
+                loading="lazy"
+              />
+            </div>
+          )}
+
+          <aside className="space-y-4">
+            <div className="rounded-2xl border border-primary/30 bg-primary/5 p-6">
+              <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-primary/15 text-primary mb-3">
+                <CalendarClock size={16} />
+              </div>
+              <div className="font-display font-semibold">What we cover</div>
+              <ul className="mt-2 text-sm text-muted-foreground space-y-1.5">
+                <li>· Your idea, in your words</li>
+                <li>· Scope, stack and timeline</li>
+                <li>· Honest pricing range</li>
+                <li>· Whether AI agents fit the build</li>
+              </ul>
+            </div>
+
+            <a
+              href={WHATSAPP}
+              target="_blank"
+              rel="noreferrer"
+              className="block rounded-2xl border border-border bg-card p-6 hover:border-primary/60 transition"
+            >
+              <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-400 mb-3">
+                <MessageCircle size={16} />
+              </div>
+              <div className="font-display font-semibold">Prefer WhatsApp?</div>
+              <div className="mt-1 text-sm text-muted-foreground">
+                Ping <span className="font-mono text-foreground">+91 62024 42690</span> and
+                we&rsquo;ll pick it up.
+              </div>
+            </a>
+
+            <a
+              href="tel:+916202442690"
+              className="block rounded-2xl border border-border bg-card p-6 hover:border-primary/60 transition"
+            >
+              <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-primary/15 text-primary mb-3">
+                <Phone size={16} />
+              </div>
+              <div className="font-display font-semibold">Call directly</div>
+              <div className="mt-1 text-sm text-muted-foreground">+91 62024 42690</div>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  );
+}
