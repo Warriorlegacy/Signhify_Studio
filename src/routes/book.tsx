@@ -76,8 +76,8 @@ function BookPage() {
           company: "",
           type: projectType,
           scope: `Discovery Call Booking on ${date || "Next Available Slot"} at ${slot}`,
-          budget: "$799 - Agent Swarm",
-          timeline: "2 weeks",
+          budget: "₹25,000 / $299 — Starter Build (fixed, one-time)",
+          timeline: "1 week",
           goals: [projectType],
           message: notes.trim() || `Booked discovery call slot: ${date || "Soonest"} ${slot}`,
         },
@@ -222,7 +222,7 @@ function BookPage() {
                         className="w-full rounded-xl border border-border/80 bg-surface/60 px-3.5 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none"
                       >
                         <option value="AI SaaS MVP">AI SaaS MVP (2-Week Sprint)</option>
-                        <option value="Autonomous Agent Swarm">Autonomous AI Agent Swarm</option>
+                        <option value="Starter Build">Starter Build — ₹25,000 / $299 (fixed, 1 week)</option>
                         <option value="Full Stack App">Full Stack Custom Web App</option>
                         <option value="Digital Marketing">AI Digital Marketing & Growth</option>
                       </select>
